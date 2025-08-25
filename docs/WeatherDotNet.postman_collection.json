@@ -1,0 +1,29 @@
+{
+	"info": {
+		"_postman_id": "e1faf306-4b9b-4c8d-87d6-4ae8f108eb6f",
+		"name": "WeatherDotNet",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37562833"
+	},
+	"item": [
+		{
+			"name": "getWeather",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:9292/GetWeatherForecast",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9292",
+					"path": [
+						"GetWeatherForecast"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "qsUYHXtypcORZ963BsSsmO1Pu5oljzMP3iYPkf0j4Tc=",
+  "Source": "tryDotNet",
+  "BasePath": "_content/tryDotNet",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
